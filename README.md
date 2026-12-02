@@ -9,13 +9,13 @@
 
 ## About
 
-I'm **Hussein Alnajar**, a full-stack web and game server developer from Iraq. I build every project end to end, back end and front end: game servers, the stores that power them, and systems that run real businesses.
+I'm **Hussein Alnajar**, a full-stack web and game server developer from Iraq. I work end to end, back end and front end: game servers, the stores that power them, and systems that run real businesses.
 
 ## Work
 
 | Project | What it is | Link |
 | --- | --- | --- |
-| **Triggers PvP** | Arabic competitive FiveM server: ranked modes, battle royale, arenas and a leaderboard. Built entirely by me. | [discord.gg/trg](https://discord.gg/trg) |
+| **Triggers PvP** | Arabic competitive FiveM server: ranked modes, battle royale, arenas and a leaderboard. I work on it as a developer. | [discord.gg/trg](https://discord.gg/trg) |
 | **Odyssey RP** | Iraqi GTA V roleplay city with a live website and in-game store | [odyrp.site](https://odyrp.site) |
 | **FNC Studio** | Store for FiveM scripts and Discord bots | [fncstudio.site](https://fncstudio.site) |
 
