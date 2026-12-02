@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1E1E1E" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.72" cy="0.35" r="0.6">
+      <stop offset="0" stop-color="#7CB701" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#7CB701" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fade" cx="0.5" cy="0.45" r="0.7">
+      <stop offset="0.4" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="1"/>
+    </radialGradient>
+    <filter id="soft" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <style>
+      .d{font-family:'Archivo Black','Arial Black','Helvetica Neue',Arial,sans-serif;font-weight:900}
+      .m{font-family:'Geist Mono',ui-monospace,Menlo,Consolas,monospace}
+      .b{font-family:'Geist','Segoe UI',Helvetica,Arial,sans-serif}
+      @keyframes blink{50%{opacity:.15}}
+      .rec{animation:blink 1.4s steps(1) infinite}
+    </style>
+  </defs>
+
+  <rect width="1280" height="360" fill="#000"/>
+  <rect width="1280" height="360" fill="url(#g)"/>
+  <rect width="1280" height="360" fill="url(#glow)"/>
+  <rect width="1280" height="360" fill="url(#fade)"/>
+  <line x1="820" y1="-40" x2="1020" y2="400" stroke="#9BE300" stroke-opacity="0.35" stroke-width="2"/>
+  <line x1="1010" y1="-40" x2="1210" y2="400" stroke="#9BE300" stroke-opacity="0.18" stroke-width="2"/>
+
+  <!-- HUD corners -->
+  <g fill="none" stroke="#7CB701" stroke-width="3">
+    <path d="M24 52V24H52"/><path d="M1228 24H1256V52"/>
+    <path d="M24 308V336H52"/><path d="M1228 336H1256V308"/>
+  </g>
+  <circle class="rec" cx="68" cy="318" r="5" fill="#FF3B30"/>
+  <text x="82" y="323" class="m" font-size="14" fill="#FFFFFF">LIVE · BAGHDAD</text>
+  <text x="1212" y="323" class="m" font-size="14" fill="#9B999B" text-anchor="end">husseinalnajar.dev</text>
+
+  <!-- Name -->
+  <text x="80" y="150" class="d" font-size="104" fill="#FFFFFF" letter-spacing="-2">HUSSEIN</text>
+  <text x="80" y="250" class="d" font-size="104" fill="none" stroke="#7CB701" stroke-width="10" stroke-opacity="0.35" letter-spacing="-2" filter="url(#soft)">ALNAJAR</text>
+  <text x="80" y="250" class="d" font-size="104" fill="none" stroke="#7CB701" stroke-width="2.5" letter-spacing="-2">ALNAJAR</text>
+
+  <text x="84" y="290" class="b" font-size="22" fill="#D6D6D6">Full-Stack Web &amp; Game Server Developer</text>
+  <text x="525" y="290" class="d" font-size="22" fill="#9B999B">aka <tspan fill="#7CB701">VIKTO</tspan></text>
+</svg>
